@@ -1,0 +1,135 @@
+:root {
+  --main-color: #2c3e50;
+  --secondary-color: #1abc9c;
+}
+.bg-main {
+  background-color: var(--main-color) !important;
+}
+.text-main {
+  color: var(--main-color);
+}
+.bg-page-secondary {
+  background-color: var(--secondary-color);
+}
+.container {
+  max-width: 1644px;
+}
+.page-margin {
+  margin-top: 111px;
+}
+
+.p-page {
+  padding-block: 90px;
+}
+.large-text {
+  font-size: xxx-large;
+}
+
+.page-height {
+  min-height: calc(100vh - 111px);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+/*  */
+.navbar {
+  background-color: var(--main-color);
+  /* color: white; */
+}
+
+.navbar-brand:focus,
+.navbar-brand:hover {
+  color: white;
+}
+.nav-item .nav-link {
+  color: white;
+}
+.navbar-brand {
+  color: white;
+}
+.navbar-nav .nav-link.active {
+  background-color: var(--secondary-color);
+  color: white;
+}
+.footer {
+  padding-block: 106px;
+}
+.social-icon {
+  width: 50px;
+  height: 50px;
+}
+.rights {
+  background-color: #1a252f;
+}
+.home-img {
+  width: 300px;
+}
+h1 {
+  font-size: xxx-large;
+}
+.separator {
+  width: 100px;
+  height: 5px;
+  background-color: white;
+  /* margin: 0 15px; */
+}
+.form-control:focus {
+  box-shadow: none;
+  border: none;
+}
+label.top-0 {
+  top: 0;
+}
+label.top-40 {
+  top: 40px;
+}
+label {
+  color: var(--secondary-color);
+  margin-bottom: 7px;
+  transition: 0.6s top;
+}
+.btn.submit-btn:hover {
+  /* color: var(--secondary-color); */
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+.overlay {
+  inset: 0;
+  background-color: rgba(26, 188, 156, 0);
+  transition: all 0.5s ease;
+}
+.img-container:hover .overlay {
+  background-color: rgba(26, 188, 156, 0.85);
+}
+.overlay i {
+  font-size: 100px;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.img-container:hover .overlay i {
+  opacity: 1;
+}
+
+.portfolio-modal {
+  z-index: 9999;
+  background-color: rgba(55, 126, 213, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  inset: 0;
+}
+.portfolio-modal img {
+  width: 750px;
+}
+
+form {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  form {
+    width: 50%;
+  }
+}
